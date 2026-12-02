@@ -11,10 +11,8 @@ proxy-groups:
   proxies:
   - ⚡ ‍低延迟
   - 👆🏻 ‍指定
-  - 🇭🇰 ‍香港
   - 🇸🇬 ‍新加坡
   - 🇺🇸 ‍美国
-  - 👆🏻🇭🇰 ‍香港
   - 👆🏻🇸🇬 ‍新加坡
   - 👆🏻🇺🇸 ‍美国
   - DIRECT
@@ -23,7 +21,6 @@ proxy-groups:
   type: url-test
   tolerance: 100
   use: &id001
-  - HK
   - SG
   - US
 - name: 👆🏻 ‍指定
@@ -45,9 +42,7 @@ proxy-groups:
   type: select
   proxies:
   - 🛩️ ‍墙内
-  - 🇭🇰 ‍香港
   - ✈️ ‍起飞
-  - 👆🏻🇭🇰 ‍香港
   - 👆🏻 ‍指定
 - name: 🤖 ‍AI
   type: select
@@ -65,40 +60,23 @@ proxy-groups:
   - ✈️ ‍起飞
   - 🛩️ ‍墙内
   - 💩 ‍广告
-- name: 🇭🇰 ‍香港
-  type: url-test
-  tolerance: 100
-  use: &id002
-  - HK
 - name: 🇸🇬 ‍新加坡
   type: url-test
   tolerance: 100
-  use: &id003
+  use: &id002
   - SG
 - name: 🇺🇸 ‍美国
   type: url-test
   tolerance: 300
-  use: &id004
+  use: &id003
   - US
-- name: 👆🏻🇭🇰 ‍香港
-  type: select
-  use: *id002
 - name: 👆🏻🇸🇬 ‍新加坡
   type: select
-  use: *id003
+  use: *id002
 - name: 👆🏻🇺🇸 ‍美国
   type: select
-  use: *id004
+  use: *id003
 proxy-providers:
-  HK:
-    type: http
-    url: https://raw.kgithub.com/zhangxiangxin/FreeFetchNode/main/trials_providers/nova.live#Novalive/HK.yaml
-    interval: 180
-    path: trials_providers/nova.live#Novalive/HK.yaml
-    health-check:
-      enable: true
-      url: https://i.ytimg.com/generate_204
-      interval: 30
   SG:
     type: http
     url: https://raw.kgithub.com/zhangxiangxin/FreeFetchNode/main/trials_providers/nova.live#Novalive/SG.yaml
