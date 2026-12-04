@@ -98,9 +98,9 @@ proxy-groups:
   type: select
   proxies: *id004
 proxies:
-- {name: 🇭🇰 HK000 香港 低保慢速节点 升级请买官网套餐 永久官网地址 nova.live 需要翻墙 - NovaLive, server: trapping.manned.unengaged.aliyungslb.com, port: 16918, type: trojan, password: 42ac9b83-5403-36e1-9cc0-0138a98c29ff, sni: fastly.cdn.steampipe.steamcontent.com, skip-cert-verify: true, udp: true}
-- {name: 🇸🇬 SG001 新加坡 0.5倍率 低保慢速节点 升级请买官网套餐 永久官网地址 nova.live 需要翻墙 - NovaLive, server: parasail.undertook.barcode.aliyungslb.com, port: 55578, type: trojan, password: 42ac9b83-5403-36e1-9cc0-0138a98c29ff, sni: fastly.cdn.steampipe.steamcontent.com, skip-cert-verify: true, udp: true}
-- {name: 🇺🇸 US000 美国 低保慢速节点 升级请买官网套餐 永久官网地址 nova.live 需要翻墙 - NovaLive, server: try.ditto.refocus.aliyungslb.com, port: 14043, type: trojan, password: 42ac9b83-5403-36e1-9cc0-0138a98c29ff, sni: upos-hz-mirrorakam.akamaized.net, skip-cert-verify: true, udp: true}
+- {name: 🇭🇰 HK000 香港 低保慢速节点 升级请买官网套餐 永久官网地址 nova.live 需要翻墙 - NovaLive, server: trapping.manned.unengaged.aliyungslb.com, port: 16918, type: trojan, password: c3821be7-309e-3baa-8d67-36d5ab446b59, sni: steampipe-partner.akamaized.net, skip-cert-verify: true, udp: true}
+- {name: 🇸🇬 SG001 新加坡 0.5倍率 低保慢速节点 升级请买官网套餐 永久官网地址 nova.live 需要翻墙 - NovaLive, server: parasail.undertook.barcode.aliyungslb.com, port: 55578, type: trojan, password: c3821be7-309e-3baa-8d67-36d5ab446b59, sni: steampipe-partner.akamaized.net, skip-cert-verify: true, udp: true}
+- {name: 🇺🇸 US000 美国 低保慢速节点 升级请买官网套餐 永久官网地址 nova.live 需要翻墙 - NovaLive, server: try.ditto.refocus.aliyungslb.com, port: 14043, type: trojan, password: c3821be7-309e-3baa-8d67-36d5ab446b59, sni: steampipe-kr.akamaized.net, skip-cert-verify: true, udp: true}
 rules:
 - DOMAIN-SUFFIX,acl4.ssr,DIRECT
 - DOMAIN-SUFFIX,ip6-localhost,DIRECT
@@ -4906,6 +4906,7 @@ rules:
 - DOMAIN-SUFFIX,pximg.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,python.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,qbittorrent.org,✈️ ‍起飞
+- DOMAIN-SUFFIX,qgcmz.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,qgirl.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,qi-gong.me,✈️ ‍起飞
 - DOMAIN-SUFFIX,qianbai.tw,✈️ ‍起飞
@@ -5909,6 +5910,7 @@ rules:
 - DOMAIN-SUFFIX,w-pool.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,w3s.link,✈️ ‍起飞
 - DOMAIN-SUFFIX,waffle1999.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,waifulabs.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,wainao.me,✈️ ‍起飞
 - DOMAIN-SUFFIX,walletconnect.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,walletconnect.org,✈️ ‍起飞
@@ -6125,6 +6127,7 @@ rules:
 - DOMAIN-SUFFIX,xn--noss43i.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,xn--oiq.cc,✈️ ‍起飞
 - DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,✈️ ‍起飞
+- DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,xn--u2u927b.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,xn--vuqv2cf7wzyig79c.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,xnpool.com,✈️ ‍起飞
